@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+.sonar/
+.scannerwork/
+runs/
+reports/
+PROMPT.txt
+FOLLOWUP_PROMPT.txt
+allowlist.seed.json

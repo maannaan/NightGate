@@ -1,0 +1,18 @@
+{
+  "allowlist": [
+    "typescript:S1854",
+    "javascript:S1854",
+    "typescript:S3504",
+    "javascript:S3504",
+    "typescript:S4138",
+    "javascript:S4138",
+    "typescript:S1481",
+    "javascript:S1481"
+  ],
+  "notes": [
+    "S1854 unused assignments — safe mechanical",
+    "S3504 var→let/const — safe mechanical",
+    "S4138 prefer for-of — safe mechanical",
+    "NOT allowlisted: S1523 (eval/dynamic code — security), S2486 (empty catch — trust risk)"
+  ]
+}
